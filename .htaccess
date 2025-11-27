@@ -1,0 +1,20 @@
+RewriteEngine On
+
+# Enable mod_rewrite
+Options +FollowSymLinks
+
+# Handle the root directory
+DirectoryIndex index.php index.html
+
+# Allow access to all directories
+# Remove any restrictive rules that might cause "Forbidden" errors
+
+# Handle both /internship-cms/ and / paths
+# If someone accesses /admin/ directly, redirect to /internship-cms/admin/
+RewriteCond %{REQUEST_URI} ^/admin/(.*)$
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^admin/(.*)$ /internship-cms/admin/$1 [R=301,L]
+
+# Handle 404 errors
+ErrorDocument 404 /internship-cms/404.php

@@ -1,0 +1,139 @@
+/* Font Awesome Icons CSS - Clean icon solution */
+/* This provides proper Font Awesome icon functionality */
+
+/* Basic icon styles */
+.icon {
+    display: inline-block;
+    width: 1em;
+    height: 1em;
+    vertical-align: middle;
+    text-align: center;
+    line-height: 1;
+}
+
+/* Font Awesome icon classes - replacing Unicode fallbacks */
+.fa-search::before { content: "\f002"; } /* search */
+.fa-user::before { content: "\f007"; } /* user */
+.fa-cog::before { content: "\f013"; } /* cog */
+.fa-plus::before { content: "\f067"; } /* plus */
+.fa-edit::before { content: "\f044"; } /* edit */
+.fa-trash::before { content: "\f1f8"; } /* trash */
+.fa-eye::before { content: "\f06e"; } /* eye */
+.fa-calendar::before { content: "\f073"; } /* calendar */
+.fa-map-marker::before { content: "\f041"; } /* map-marker */
+.fa-building::before { content: "\f1ad"; } /* building */
+.fa-money-bill::before { content: "\f0d6"; } /* money-bill */
+.fa-clock::before { content: "\f017"; } /* clock */
+.fa-phone::before { content: "\f095"; } /* phone */
+.fa-envelope::before { content: "\f0e0"; } /* envelope */
+.fa-globe::before { content: "\f0ac"; } /* globe */
+.fa-graduation-cap::before { content: "\f19d"; } /* graduation-cap */
+.fa-briefcase::before { content: "\f0b1"; } /* briefcase */
+.fa-heart::before { content: "\f004"; } /* heart */
+.fa-star::before { content: "\f005"; } /* star */
+.fa-check::before { content: "\f00c"; } /* check */
+.fa-times::before { content: "\f00d"; } /* times */
+.fa-arrow-right::before { content: "\f061"; } /* arrow-right */
+.fa-arrow-left::before { content: "\f060"; } /* arrow-left */
+.fa-chevron-up::before { content: "\f077"; } /* chevron-up */
+.fa-chevron-down::before { content: "\f078"; } /* chevron-down */
+.fa-external-link::before { content: "\f08e"; } /* external-link */
+.fa-download::before { content: "\f019"; } /* download */
+.fa-upload::before { content: "\f093"; } /* upload */
+.fa-settings::before { content: "\f013"; } /* settings */
+.fa-home::before { content: "\f015"; } /* home */
+.fa-info-circle::before { content: "\f05a"; } /* info-circle */
+.fa-warning::before { content: "\f071"; } /* warning */
+.fa-exclamation-triangle::before { content: "\f071"; } /* exclamation-triangle */
+
+/* Admin specific icons */
+.fa-dashboard::before { content: "\f080"; } /* dashboard */
+.fa-users::before { content: "\f0c0"; } /* users */
+.fa-tags::before { content: "\f02c"; } /* tags */
+.fa-chart-bar::before { content: "\f080"; } /* chart-bar */
+.fa-user-edit::before { content: "\f4ff"; } /* user-edit */
+.fa-sign-out::before { content: "\f08b"; } /* sign-out */
+.fa-tachometer-alt::before { content: "\f3fd"; } /* tachometer-alt */
+.fa-briefcase::before { content: "\f0b1"; } /* briefcase */
+.fa-chart-line::before { content: "\f201"; } /* chart-line */
+.fa-inbox::before { content: "\f01c"; } /* inbox */
+.fa-bolt::before { content: "\f0e7"; } /* bolt */
+.fa-history::before { content: "\f1da"; } /* history */
+.fa-user-shield::before { content: "\f505"; } /* user-shield */
+.fa-lock::before { content: "\f023"; } /* lock */
+.fa-sign-in::before { content: "\f090"; } /* sign-in */
+.fa-handshake::before { content: "\f2b5"; } /* handshake */
+.fa-paper-plane::before { content: "\f1d8"; } /* paper-plane */
+.fa-exclamation-triangle::before { content: "\f071"; } /* exclamation-triangle */
+.fa-lightbulb::before { content: "\f0eb"; } /* lightbulb */
+.fa-copy::before { content: "\f0c5"; } /* copy */
+.fa-check-circle::before { content: "\f058"; } /* check-circle */
+.fa-times-circle::before { content: "\f057"; } /* times-circle */
+.fa-chevron-left::before { content: "\f053"; } /* chevron-left */
+.fa-chevron-right::before { content: "\f054"; } /* chevron-right */
+.fa-external-link-alt::before { content: "\f35d"; } /* external-link-alt */
+.fa-money-bill-wave::before { content: "\f53a"; } /* money-bill-wave */
+.fa-map-marker-alt::before { content: "\f3c5"; } /* map-marker-alt */
+.fa-calendar-alt::before { content: "\f073"; } /* calendar-alt */
+.fa-calendar-times::before { content: "\f273"; } /* calendar-times */
+.fa-file-alt::before { content: "\f15c"; } /* file-alt */
+.fa-list-check::before { content: "\f0ae"; } /* list-check */
+.fa-tasks::before { content: "\f0ae"; } /* tasks */
+.fa-cogs::before { content: "\f085"; } /* cogs */
+.fa-filter::before { content: "\f0b0"; } /* filter */
+.fa-th::before { content: "\f00a"; } /* th */
+.fa-list::before { content: "\f03a"; } /* list */
+.fa-refresh::before { content: "\f021"; } /* refresh */
+.fa-phone::before { content: "\f095"; } /* phone */
+.fa-map-marker::before { content: "\f041"; } /* map-marker */
+
+/* Responsive icon sizing */
+.icon-sm { font-size: 0.875em; }
+.icon-lg { font-size: 1.25em; }
+.icon-xl { font-size: 1.5em; }
+.icon-2x { font-size: 2em; }
+.icon-3x { font-size: 3em; }
+
+/* Icon colors */
+.icon-primary { color: #4f46e5; }
+.icon-secondary { color: #6c757d; }
+.icon-success { color: #10b981; }
+.icon-danger { color: #ef4444; }
+.icon-warning { color: #f59e0b; }
+.icon-info { color: #3b82f6; }
+.icon-light { color: #f8fafc; }
+.icon-dark { color: #1e293b; }
+
+/* Icon animations */
+.icon-spin {
+    animation: icon-spin 2s linear infinite;
+}
+
+@keyframes icon-spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+.icon-pulse {
+    animation: icon-pulse 1s steps(8) infinite;
+}
+
+@keyframes icon-pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+    100% { transform: scale(1); }
+}
+
+/* Font Awesome font family */
+.fa, .fas, .far, .fal, .fab {
+    font-family: "Font Awesome 6 Free", "Font Awesome 6 Pro", "Font Awesome 6 Brands";
+    font-weight: 900;
+}
+
+.far {
+    font-weight: 400;
+}
+
+.fab {
+    font-weight: 400;
+}
